@@ -309,7 +309,7 @@ Ticket not reported.
 - <code>A-known&#95;gap</code>: Known expected failure
 - **call:** Failed: the worker selects only READY tasks, so a task left RUNNING by a worker that died is never run again (django-tasks-db#5)
 - <code>extra-a task whose worker died is run again by what django-tasks-db runs</code>: Known expected failure
-- **call:** AssertionError: a stranded row (&#x27;2c082b4e-6487-47f9-9de9-b932e7a36f89&#x27;) was not re-dispatched by the recovery tick: nothing in production re-selects its state, so a dead owner strands it permanently<br>assert &#x27;2c082b4e-6487-47f9-9de9-b932e7a36f89&#x27; in &#91;&#93;
+- **call:** AssertionError: a stranded row (&#x27;4eccc19c-576f-457d-b85d-e257ea3a0457&#x27;) was not re-dispatched by the recovery tick: nothing in production re-selects its state, so a dead owner strands it permanently<br>assert &#x27;4eccc19c-576f-457d-b85d-e257ea3a0457&#x27; in &#91;&#93;
 
 </details>
 
